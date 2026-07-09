@@ -1,0 +1,171 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1a252f;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+    border-bottom: 4px solid #c0392b;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-style: italic;
+    color: #bdc3c7;
+}
+
+/* Layout Principal */
+main {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+.posts {
+    flex: 2;
+}
+
+.post {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.post h2 {
+    color: #1a252f;
+    margin-bottom: 10px;
+}
+
+.meta {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+.like-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.2s;
+}
+
+.like-btn:hover {
+    background: #c0392b;
+}
+
+/* Barra Lateral e Formulário */
+.sidebar {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    color: #1a252f;
+    border-bottom: 2px solid #f1f2f6;
+    padding-bottom: 5px;
+}
+
+#comment-form input, #comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#comment-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+#comment-form button {
+    width: 100%;
+    background: #1a252f;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#comment-form button:hover {
+    background: #2c3e50;
+}
+
+/* Seção de comentários dinâmicos */
+.comments-section {
+    margin-top: 30px;
+}
+
+#comments-list {
+    list-style: none;
+}
+
+#comments-list li {
+    background: #f8f9fa;
+    padding: 10px;
+    border-left: 4px solid #1a252f;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    border-radius: 0 4px 4px 0;
+}
+
+#comments-list li strong {
+    color: #c0392b;
+}
+
+/* Rodapé */
+footer {
+    background: #1a252f;
+    color: #7f8c8d;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    .container {
+        width: 92%;
+    }
+}
